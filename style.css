@@ -1,0 +1,91 @@
+@import url('https://fonts.googleapis.com/css2?family=BBH+Bartle&family=Badeen+Display&family=Orbitron:wght@400..900&family=Roboto+Mono:ital,wght@0,100..700;1,100..700&family=Roboto:ital,wght@0,100..900;1,100..900&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=BBH+Bartle&family=Badeen+Display&family=Orbitron:wght@400..900&family=Oxanium:wght@200..800&family=Roboto+Mono:ital,wght@0,100..700;1,100..700&family=Roboto:ital,wght@0,100..900;1,100..900&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+
+
+orbitron-uniquifier {
+  font-family: "Orbitron", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: weight;
+  font-style: normal;
+}
+
+oxanium-uniquifier {
+  font-family: "Oxanium", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: weight;
+  font-style: normal;
+}
+
+body {
+    background-color: rgb(10, 235, 10);
+    margin: auto;
+}
+header {
+    background: linear-gradient(to bottom, rgb(10, 235, 10), rgb(2, 51, 2));
+    
+}
+header > h1#um {
+     font-family: "Oxanium", sans-serif;
+    text-align: center;
+    color: white;
+}
+header > p {
+    text-align: center;
+    margin-bottom: 30px;
+    color: white;
+}
+nav > a{
+    padding: 5px;
+    color: white;
+    border-radius: 5px ;
+    text-decoration: none;
+}
+nav > a:hover {
+    background-color: aqua;
+    color: rgb(189, 153, 223);
+}
+h2 {
+    background: linear-gradient(to right, rgb(94, 240, 94), rgb(146, 241, 146));
+    margin-left: 5px;
+    font-family: "Orbitron", sans-serif;
+}
+main {
+    background-color: white;
+    
+    
+}
+main > h1#titulo {
+    margin: auto;
+    font-family: "Orbitron", sans-serif;;
+}
+ .nootebok {display: block;}
+ .celular {display: none;}
+
+@media (max-width: 600px) {
+ .celular{display: block;}
+ .nootebok {display: none;}
+}
+ 
+.grande {display: block;}
+.pequena {display: none;}
+
+@media (max-width: 600px) {
+.grande {display: none;}
+.pequena {display: block;}
+
+}
+
+h3 {
+    background-color: rgb(27, 99, 27);
+}
+aside {
+    background-color: rgb(86, 246, 86);
+}
+footer {
+    text-align: center;
+    margin-bottom: auto;
+    background-color: rgb(5, 120, 5);
+}
